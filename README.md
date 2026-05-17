@@ -2,7 +2,7 @@
 
 **Digital Design & Verification Engineer**
 
-🎓 M.Eng Electrical & Electronic Engineering (1st Class Honours) — University of Galway, Ireland
+🎓 M.Eng Electrical & Electronic Engineering (1st Class Honours) - University of Galway, Ireland
 🔧 Currently training in Advanced VLSI Design & Verification (Maven Silicon)
 🎯 Focused on RTL Design, ASIC Verification, and SoC Architecture
 
