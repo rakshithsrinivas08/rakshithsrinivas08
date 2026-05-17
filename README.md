@@ -1,110 +1,58 @@
-\# RISC-V RV32I 5-Stage Pipelined Processor
+\# Rakshith-Srinivas
 
+\# Hi, I'm Rakshith 👋
 
 
-A fully synthesizable 32-bit RISC-V processor implementing the RV32I base integer
 
-instruction set, with a 5-stage pipeline and UVM-based verification environment.
+\*\*Digital Design \& Verification Engineer\*\*
 
 
 
-\## Architecture Overview
+🎓 M.Eng Electrical \& Electronic Engineering (1st Class Honours) - University of Galway, Ireland
 
+🔧 Currently training in Advanced VLSI Design \& Verification 
 
+🎯 Focused on RTL Design, ASIC Verification, and SoC Architecture
 
-!\[Block Diagram](doc/diagrams/top\_level\_block\_diagram.svg)
 
 
+\## 🛠️ Technical Skills
 
-\### Pipeline Stages
 
-1\. \*\*IF\*\* - Instruction Fetch
 
-2\. \*\*ID\*\* - Instruction Decode \& Register Read
+\*\*HDL \& HVL:\*\* Verilog, SystemVerilog, VHDL
 
-3\. \*\*EX\*\* - Execute / ALU Operation
+\*\*Verification:\*\* UVM, SVA, Coverage-Driven Verification, Constrained Random
 
-4\. \*\*MEM\*\* - Memory Access
+\*\*Design:\*\* RTL Coding, FSM Design, Pipeline Architecture, Clock Domain Crossing
 
-5\. \*\*WB\*\* - Write Back
+\*\*Protocols:\*\* SPI, I2C, UART, AXI-Lite
 
+\*\*EDA Tools:\*\* Cadence (Xcelium, Genus), Synopsys (VCS, Design Compiler), Siemens (QuestaSim)
 
+\*\*Other:\*\* FPGA (Xilinx Vivado), STA, DFT, Perl, Python, Linux/Unix, Git
 
-\### Features
 
-\- \[ ] RV32I base integer instruction set (37 instructions)
 
-\- \[ ] 5-stage pipeline with forwarding unit
+\## 📂 Key Projects
 
-\- \[ ] Data hazard detection and stalling
 
-\- \[ ] Branch prediction (static not-taken)
 
-\- \[ ] Instruction and Data memory interfaces
+| Project | Description | Status |
 
-\- \[ ] Full UVM verification environment
+|---------|-------------|--------|
 
-\- \[ ] Synthesis targeting Xilinx Artix-7
+| \[RISC-V RV32I Processor](https://github.com/YOUR\_USERNAME/RISC-V-RV32I-Pipelined-Processor) | 5-stage pipelined processor with full UVM verification | 🔨 In Progress |
 
+| \[SPI Controller](https://github.com/YOUR\_USERNAME/SPI-Controller-UVM) | SPI Master/Slave with UVM testbench | 📅 Coming Soon |
 
+| Maven Silicon Capstone | Industry-standard design with full verification closure | 📅 Coming Dec 2026 |
 
-\### Supported Instructions
 
 
+\## 📫 How to reach me
 
-\*\*R-Type:\*\* ADD, SUB, AND, OR, XOR, SLL, SRL, SRA, SLT, SLTU
+\- LinkedIn: www.linkedin.com/in/rakshith-srinivas-6ba483242
 
-\*\*I-Type:\*\* ADDI, ANDI, ORI, XORI, SLTI, SLTIU, SLLI, SRLI, SRAI, LW, LB, LH, LBU, LHU, JALR
-
-\*\*S-Type:\*\* SW, SB, SH
-
-\*\*B-Type:\*\* BEQ, BNE, BLT, BGE, BLTU, BGEU
-
-\*\*U-Type:\*\* LUI, AUIPC
-
-\*\*J-Type:\*\* JAL
-
-
-
-\## Verification Strategy
-
-
-
-\- Directed tests for each instruction type
-
-\- Constrained random instruction sequences
-
-\- UVM scoreboard with reference model comparison
-
-\- Functional coverage: instruction type, hazard scenarios, branch outcomes
-
-\- Code coverage: statement, branch, toggle, FSM
-
-
-
-\## Tools
-
-
-
-\- \*\*Simulation:\*\* Cadence Xcelium / Synopsys VCS
-
-\- \*\*Synthesis:\*\* Synopsys Design Compiler / Xilinx Vivado
-
-\- \*\*Verification:\*\* UVM 1.2, SystemVerilog
-
-
-
-\## Status
-
-
-
-🔨 \*\*In Progress\*\* - Currently in specification and architecture phase
-
-
-
-\## Author
-
-
-
-\*\*Rakshith Srinivas\*\* - M.Eng EEE, University of Galway
+\- Email: rakshithsrinivasmurthy@gmail.com
 
